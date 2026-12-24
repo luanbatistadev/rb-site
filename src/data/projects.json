@@ -1,5 +1,42 @@
 [
   {
+    "id": "rumo",
+    "name": "Rumo",
+    "tagline": {
+      "pt-BR": "Suas viagens viram vídeo num globo 3D",
+      "en": "Your trips become a video on a 3D globe"
+    },
+    "year": "2026",
+    "client": "RB Computing Development",
+    "role": {
+      "pt-BR": "Produto próprio",
+      "en": "In-house product"
+    },
+    "platforms": ["apple", "android", "flutter"],
+    "description": {
+      "pt-BR": "App que transforma uma viagem num vídeo curto animado sobre um globo 3D, pronto para Stories e Reels.",
+      "en": "App that turns a trip into a short animated video on a 3D globe, ready for Stories and Reels."
+    },
+    "challenge": {
+      "pt-BR": "Vídeos de rota de viagem num mapa são populares nas redes, mas fazer um bom exigia programas de edição ou apps caros. Queríamos que qualquer pessoa montasse o seu em um minuto, direto no celular.",
+      "en": "Travel route videos on a map are popular on social media, but making a good one took editing software or expensive apps. We wanted anyone to make theirs in a minute, right on the phone."
+    },
+    "solution": {
+      "pt-BR": "Criamos em Flutter um globo 3D com imagens de satélite da NASA, rotas por estrada, 14 veículos em 3D e exportação de vídeo feita no próprio aparelho, sem servidor. O app está em 19 idiomas, sem cadastro e sem anúncios.",
+      "en": "We built in Flutter a 3D globe with NASA satellite imagery, road routes, 14 3D vehicles and video export rendered on the device, with no server. The app is in 19 languages, with no sign-up and no ads."
+    },
+    "metrics": [
+      { "value": "iOS + Android", "label": { "pt-BR": "Plataformas", "en": "Platforms" } },
+      { "value": "19", "label": { "pt-BR": "Idiomas", "en": "Languages" } },
+      { "value": "100%", "label": { "pt-BR": "Vídeo feito no aparelho", "en": "On-device rendering" } }
+    ],
+    "links": {
+      "playStore": "https://play.google.com/store/apps/details?id=com.rb.rumo"
+    },
+    "image": "/rumo_image.webp",
+    "gallery": ["/rumo_image.webp"]
+  },
+  {
     "id": "dfora",
     "name": "dFora",
     "tagline": {
