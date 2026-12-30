@@ -165,7 +165,7 @@ export const pickfewTerms: Record<"pt-BR" | "en", LegalDocument> = {
         "blocks": [
           {
             "kind": "p",
-            "text": "Dúvidas sobre estes termos: PICKFEW_SUPPORT_EMAIL"
+            "text": "Dúvidas sobre estes termos: pickfewapp@gmail.com"
           }
         ]
       }
@@ -335,7 +335,7 @@ export const pickfewTerms: Record<"pt-BR" | "en", LegalDocument> = {
         "blocks": [
           {
             "kind": "p",
-            "text": "Questions about these terms: PICKFEW_SUPPORT_EMAIL"
+            "text": "Questions about these terms: pickfewapp@gmail.com"
           }
         ]
       }

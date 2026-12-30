@@ -20,7 +20,7 @@ export const pickfewPrivacy: Record<"pt-BR" | "en", LegalDocument> = {
             "items": [
               "Empresa: RB Computing Development Ltda.",
               "Endereço: Rua Luiza Villaça, 277, Canadá, Cascavel, Paraná, Brasil",
-              "Email: PICKFEW_SUPPORT_EMAIL"
+              "Email: pickfewapp@gmail.com"
             ]
           }
         ]
@@ -134,7 +134,7 @@ export const pickfewPrivacy: Record<"pt-BR" | "en", LegalDocument> = {
         "blocks": [
           {
             "kind": "p",
-            "text": "Apagar o App apaga o índice da biblioteca guardado no aparelho. Suas fotos e vídeos continuam na biblioteca. Para apagar os registros de compra e as estatísticas de uso ligados ao seu ID anônimo, escreva para PICKFEW_SUPPORT_EMAIL. Assinaturas são canceladas nos ajustes de assinaturas do seu Apple ID, não apagando dados."
+            "text": "Apagar o App apaga o índice da biblioteca guardado no aparelho. Suas fotos e vídeos continuam na biblioteca. Para apagar os registros de compra e as estatísticas de uso ligados ao seu ID anônimo, escreva para pickfewapp@gmail.com. Assinaturas são canceladas nos ajustes de assinaturas do seu Apple ID, não apagando dados."
           }
         ]
       },
@@ -188,7 +188,7 @@ export const pickfewPrivacy: Record<"pt-BR" | "en", LegalDocument> = {
         "blocks": [
           {
             "kind": "p",
-            "text": "Dúvidas sobre privacidade: PICKFEW_SUPPORT_EMAIL"
+            "text": "Dúvidas sobre privacidade: pickfewapp@gmail.com"
           }
         ]
       }
@@ -213,7 +213,7 @@ export const pickfewPrivacy: Record<"pt-BR" | "en", LegalDocument> = {
             "items": [
               "Company: RB Computing Development Ltda.",
               "Address: Rua Luiza Villaça, 277, Canadá, Cascavel, Paraná, Brazil",
-              "Email: PICKFEW_SUPPORT_EMAIL"
+              "Email: pickfewapp@gmail.com"
             ]
           }
         ]
@@ -327,7 +327,7 @@ export const pickfewPrivacy: Record<"pt-BR" | "en", LegalDocument> = {
         "blocks": [
           {
             "kind": "p",
-            "text": "Deleting the App deletes the library index stored on your device. Your photos and videos stay in your library. To delete the purchase records and usage statistics linked to your anonymous ID, email us at PICKFEW_SUPPORT_EMAIL. Subscriptions are cancelled in your Apple ID subscription settings, not by deleting data."
+            "text": "Deleting the App deletes the library index stored on your device. Your photos and videos stay in your library. To delete the purchase records and usage statistics linked to your anonymous ID, email us at pickfewapp@gmail.com. Subscriptions are cancelled in your Apple ID subscription settings, not by deleting data."
           }
         ]
       },
@@ -381,7 +381,7 @@ export const pickfewPrivacy: Record<"pt-BR" | "en", LegalDocument> = {
         "blocks": [
           {
             "kind": "p",
-            "text": "Questions about privacy: PICKFEW_SUPPORT_EMAIL"
+            "text": "Questions about privacy: pickfewapp@gmail.com"
           }
         ]
       }
