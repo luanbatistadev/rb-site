@@ -36,7 +36,7 @@ export const simuladoCnhPrivacy: Record<"pt-BR" | "en", LegalDocument> = {
             "kind": "list",
             "items": [
               "O App não tem contas nem login. Não pedimos seu nome, email, CPF ou telefone.",
-              "Suas provas, seus erros e seu progresso ficam no seu aparelho. Eles não são enviados para nós.",
+              "O histórico das suas provas, com as questões e as suas respostas, fica no seu aparelho.",
               "A versão grátis mostra anúncios do Google AdMob, que usa dados do aparelho para exibir e medir anúncios. Com o VIP, não há anúncios.",
               "Usamos o Google Analytics para Firebase para estatísticas de uso e o Firebase Crashlytics para relatórios de falha.",
               "O App não pede acesso à sua localização, aos contatos, às fotos, à câmera nem ao microfone.",
@@ -58,11 +58,11 @@ export const simuladoCnhPrivacy: Record<"pt-BR" | "en", LegalDocument> = {
           },
           {
             "kind": "p",
-            "text": "Compras. Os pagamentos são feitos pelo Google Play ou pela Apple. Nunca vemos os dados do seu cartão. Para saber se você é VIP, o App usa o RevenueCat, que recebe um ID anônimo gerado por ele mesmo, os recibos de compra da loja e dados básicos do aparelho."
+            "text": "Compras. Os pagamentos são feitos pelo Google Play ou pela Apple. Nunca vemos os dados do seu cartão. Para saber se você é VIP, o App usa o RevenueCat, que recebe um ID anônimo gerado por ele mesmo, o identificador da instalação no Google Analytics, os recibos de compra da loja e dados básicos do aparelho."
           },
           {
             "kind": "p",
-            "text": "Estatísticas de uso. O Google Analytics para Firebase registra eventos como abertura do App e tempo de uso, com um identificador da instalação, o modelo do aparelho, a versão do sistema e o país ou a região aproximada. Não ligamos esses dados ao seu nome nem ao seu email."
+            "text": "Estatísticas de uso. O Google Analytics para Firebase registra eventos como abertura do App, tempo de uso, provas começadas e terminadas (com matéria e nota), telas de assinatura vistas, compras iniciadas e concluídas e anúncios exibidos, com um identificador da instalação, o modelo do aparelho, a versão do sistema e o país ou a região aproximada. Não ligamos esses dados ao seu nome nem ao seu email."
           },
           {
             "kind": "p",
@@ -230,7 +230,7 @@ export const simuladoCnhPrivacy: Record<"pt-BR" | "en", LegalDocument> = {
             "kind": "list",
             "items": [
               "The App has no accounts or login. We do not ask for your name, email, tax ID or phone number.",
-              "Your practice tests, mistakes and progress stay on your device. They are not sent to us.",
+              "The history of your practice tests, with the questions and your answers, stays on your device.",
               "The free version shows ads from Google AdMob, which uses device data to show and measure ads. VIP has no ads.",
               "We use Google Analytics for Firebase for usage statistics and Firebase Crashlytics for crash reports.",
               "The App does not ask for access to your location, contacts, photos, camera or microphone.",
@@ -252,11 +252,11 @@ export const simuladoCnhPrivacy: Record<"pt-BR" | "en", LegalDocument> = {
           },
           {
             "kind": "p",
-            "text": "Purchases. Payments are handled by Google Play or Apple. We never see your card details. To know whether you are VIP, the App uses RevenueCat, which receives an anonymous ID it generates itself, the store purchase receipts and basic device data."
+            "text": "Purchases. Payments are handled by Google Play or Apple. We never see your card details. To know whether you are VIP, the App uses RevenueCat, which receives an anonymous ID it generates itself, the Google Analytics installation identifier, the store purchase receipts and basic device data."
           },
           {
             "kind": "p",
-            "text": "Usage statistics. Google Analytics for Firebase records events such as App opens and time of use, with an installation identifier, the device model, the system version and the approximate country or region. We do not link this data to your name or email."
+            "text": "Usage statistics. Google Analytics for Firebase records events such as App opens, time of use, tests started and finished (with subject and score), subscription screens viewed, purchases started and completed and ads shown, with an installation identifier, the device model, the system version and the approximate country or region. We do not link this data to your name or email."
           },
           {
             "kind": "p",
